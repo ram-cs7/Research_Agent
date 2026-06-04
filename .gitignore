@@ -1,0 +1,18 @@
+# Environments
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data and output
+data/
+chroma_db/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
