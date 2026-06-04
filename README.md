@@ -10,6 +10,10 @@ A fully autonomous research agent built with **OpenAI-Compatible LLMs + LangGrap
 
 All free resources — can run entirely locally using Ollama or using free tier cloud APIs like Groq.
 
+## Example Output
+
+![Streamlit UI Output](assets/demo.png)
+
 ---
 
 ## Architecture
